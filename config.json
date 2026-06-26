@@ -1,0 +1,18 @@
+{
+    "camera_index": 4,
+    "focal_length_x10": 9215,
+    "camera_tilt_x10": 619,
+    "camera_height_x10": 1233,
+    "cube_x_x10": 2065,
+    "cube_z_x10": 1923,
+    "cube_yaw_x10": 1350,
+    "ransac_error": 6,
+    "mask_white_s_max": 59,
+    "mask_white_v_min": 165,
+    "mask_pink_h_min": 138,
+    "mask_pink_h_max": 180,
+    "mask_pink_s_min": 20,
+    "mask_pink_v_min": 60,
+    "mask_expand_ratio": 0.03,
+    "mask_proj_margin": 0
+}
